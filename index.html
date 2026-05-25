@@ -1,1 +1,286 @@
-<h1>Site agrinho</h1>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Portal Cine-Sustentável</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            color: #2e4a3c;
+            padding-bottom: 50px;
+        }
+
+        /* Topo do Site com as cores do Agrinho */
+        header {
+            background-color: #1b4d3e; /* Verde Escuro Agrícola */
+            padding: 25px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 5px solid #fad02c; /* Linha Amarela Ouro */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            color: #fff;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-tag {
+            background-color: #fad02c;
+            color: #1b4d3e;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Banner de Apresentação do Projeto */
+        .project-banner {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 20px;
+            border-left: 6px solid #1b4d3e;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .project-banner h2 {
+            color: #1b4d3e;
+            margin-bottom: 10px;
+        }
+
+        .project-banner p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            margin: 45px 0 20px 0;
+            color: #1b4d3e;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Grid de Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e0e8e0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(27, 77, 62, 0.15);
+        }
+
+        /* Capa simulada dos Filmes */
+        .card-img-simulated {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #2e7d32, #1b4d3e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #fad02c;
+            text-align: center;
+            padding: 20px;
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #1b4d3e;
+        }
+
+        .badge-category {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .card-text {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .card-footer-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: #2e7d3e;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 12px;
+        }
+
+        .relevancia {
+            color: #ff9800;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #e0e8e0;
+            margin-top: 60px;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Cine Agrinho</h1>
+        <span class="header-tag">PROJETO ESCOLAR 2026</span>
+    </header>
+
+    <div class="container">
+        
+        <div class="project-banner">
+            <h2>Ficha do Projeto: Tecnologia e Consciência no Campo</h2>
+            <p><strong>Objetivo:</strong> Utilizar as ferramentas digitais e o formato de "Streaming" para aproximar a comunidade escolar do conteúdo sobre sustentabilidade, agricultura moderna e a preservação do meio ambiente. Esta plataforma lista os melhores conteúdos audiovisuais da atualidade para debater o futuro do nosso planeta.</p>
+        </div>
+
+        <h2 class="section-title">📺 Séries e Documentários da Atualidade</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <div class="card-img-simulated">NOSSO PLANETA (Temp. 2)</div>
+                <div class="card-content">
+                    <span class="badge-category">Netflix</span>
+                    <div class="card-title">Nosso Planeta</div>
+                    <p class="card-text">Imagens impressionantes mostrando o impacto das mudanças climáticas e como a conservação da biodiversidade protege o ecossistema.</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Biodiversidade</span>
+                        <span class="relevancia">★ Alta Relevância</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-simulated">SOLO FÉRTIL</div>
+                <div class="card-content">
+                    <span class="badge-category">Streaming / Educativo</span>
+                    <div class="card-title">Solo Fértil (Kiss the Ground)</div>
+                    <p class="card-text">Mostra como a agricultura regenerativa pode curar o solo do planeta, combater a crise climática e garantir a segurança alimentar global.</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Solo e Clima</span>
+                        <span class="relevancia">★ Essencial</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-simulated">ZAC EFRON: DOWN TO EARTH</div>
+                <div class="card-content">
+                    <span class="badge-category">Netflix</span>
+                    <div class="card-title">Curta essa Planeta</div>
+                    <p class="card-text">Uma viagem pelo mundo em busca de formas saudáveis e sustentáveis de viver, destacando o uso inteligente de água e energia limpa.</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Sustentabilidade</span>
+                        <span class="relevancia">★ Educativo</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">🎬 Filmes e Animações de Impacto</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <div class="card-img-simulated">O MENINO QUE DESCOBRIU O VENTO</div>
+                <div class="card-content">
+                    <span class="badge-category">Filme Baseado em Fatos</span>
+                    <div class="card-title">O Menino que Descobriu o Vento</div>
+                    <p class="card-text">A emocionante história de um jovem africano que cria uma turbina eólica para salvar sua comunidade da seca e da fome. Exemplo vivo de inovação no campo!</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Inovação e Energia</span>
+                        <span class="relevancia">★ Inspirador</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-simulated">WALL-E</div>
+                <div class="card-content">
+                    <span class="badge-category">Animação Disney+</span>
+                    <div class="card-title">Wall-E</div>
+                    <p class="card-text">Uma clássica, mas super atual ficção científica que alerta sobre as consequências do lixo eletrônico, do consumo desenfreado e da falta de cuidado com as plantas.</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Meio Ambiente</span>
+                        <span class="relevancia">★ Para a Família</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-simulated">LORAX: EM BUSCA DA TRÚFULA PERDIDA</div>
+                <div class="card-content">
+                    <span class="badge-category">Animação Infantil</span>
+                    <div class="card-title">O Lorax</div>
+                    <p class="card-text">Perfeito para as turmas menores do Agrinho, o filme ensina de forma lúdica sobre a importância do reflorestamento e do respeito à flora nativa.</p>
+                    <div class="card-info card-footer-info">
+                        <span>Tema: Preservação de Florestas</span>
+                        <span class="relevancia">★ Didático</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Plataforma Desenvolvida para Concurso Agrinho 2026 // Do Campo para a Escola, da Escola para o Mundo.</p>
+    </footer>
+
+</body>
+</html>
